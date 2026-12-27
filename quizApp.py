@@ -1,10 +1,11 @@
 # add more 20 questions (done)
-# fix the wordings 
-# add topics and let the user choose a topic
+# fix the wordings (done)
+# add topics and let the user choose a topic (functions)
 # save the result of quizzes
 
 print("Quiz app")
-print("by each correct answer u will get 1 more point scores start from 0")
+print("Each correct answer earns you 1 point your score starts at 0")
+#  easy
 questions = [
     ("Who is the father of computer ",["Charles Babage","Allan Turing","Bill Gates" ], "a"),
     ("Who is the father of algebra ", ["Euclid", "Al-Khwarizmi", "Pythagoras"], "b"),
@@ -26,10 +27,6 @@ questions = [
     ("Which language is mainly used to structure web pages?", ["Python", "HTML", "C++"], "b"),
     ("What is the square root of 144?", ["10", "11", "12"], "c"),
     ("Which is the largest mammal in the world?", ["Elephant", "Giraffe", "Blue whale"], "c")
-
-
-
-
 ]
 
 total_score=0
@@ -42,8 +39,7 @@ for question, options, ans in questions:
    
     if user_answer==ans: 
         total_score+=1
-        print("Correct and u got 1 more point", total_score)
-       
+        print(f"Correct! Your total score so far is: {total_score}")      
     else:
         print("your ans is wrong correct ans is", ans)
 
