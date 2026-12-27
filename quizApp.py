@@ -1,4 +1,4 @@
-# add more 20 questions 
+# add more 20 questions (done)
 # fix the wordings 
 # add topics and let the user choose a topic
 # save the result of quizzes
@@ -7,7 +7,29 @@ print("Quiz app")
 print("by each correct answer u will get 1 more point scores start from 0")
 questions = [
     ("Who is the father of computer ",["Charles Babage","Allan Turing","Bill Gates" ], "a"),
-    ("Who is the father of algebra ", ["Euclid", "Al-Khwarizmi", "Pythagoras"], "b")
+    ("Who is the father of algebra ", ["Euclid", "Al-Khwarizmi", "Pythagoras"], "b"),
+    ("Which planet is known as the Red Planet?", ["Venus", "Jupiter", "Mars"], "c"),
+    ("What is largest ocean in the world?",["Venus", "Jupiter", "Mars"], "c"),
+    ("How many sides does a hexagon has?", ["Five", "Six", "Eight"],"b"),
+    ("Which gas do plants absorb?", ["Oxygen", "Nitrogen", "Carbon dioxide"],"c"),
+    ("What is the capital of japan?", ["Tokyo", "Seoul", "Beijing"], "a"),
+    ("Which is the largest organ in human body?", ["Heart", "Skin", "Liver"],"b"),
+    ("What is the chemical symbol of gold?", ["Ag", "Fe", "Au"], "c"),
+    ("How many contents are there?", ["Five", "Six", "Seven"], "c"),
+    ("Which is the fastest land animal?", ["Lion", "Cheetah", "Horse"], "b"),
+    ("Who invented the telephone?", ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla"], "a"),
+    ("What is the boiling point of water at sea level?", ["50°C", "90°C", "100°C"], "c"),
+    ("Which country is known as the Land of the Rising Sun?", ["China", "Japan", "Thailand"], "b"),
+    ("What is the smallest prime number?", ["0", "1", "2"], "c"),
+    ("Which organ pumps blood throughout the body?", ["Lungs", "Heart", "Brain"], "b"),
+    ("How many colors are there in a rainbow?", ["Seven", "Five", "Nine"], "a"),
+    ("Which language is mainly used to structure web pages?", ["Python", "HTML", "C++"], "b"),
+    ("What is the square root of 144?", ["10", "11", "12"], "c"),
+    ("Which is the largest mammal in the world?", ["Elephant", "Giraffe", "Blue whale"], "c")
+
+
+
+
 ]
 
 total_score=0
@@ -23,7 +45,7 @@ for question, options, ans in questions:
         print("Correct and u got 1 more point", total_score)
        
     else:
-        print("Wrong")
+        print("your ans is wrong correct ans is", ans)
 
 
 
