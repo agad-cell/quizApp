@@ -1,11 +1,16 @@
-# add more 20 questions (done)
-# fix the wordings (done)
-# add topics and let the user choose a topic (functions) (done)
-# add final result
+import random
 
-print("Quiz app")
-print("Each correct answer earns you 1 point your score starts at 0")
-print("There are 20 questions in each level")
+print("~~~~~~~~~~~ \n")
+print("Quiz app \n")
+print("~~~~~~~~~~~ \n")
+
+print("|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| \n")
+print("Each correct answer earns you 1 point your score starts at 0 \n")
+print("|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| \n")
+
+print(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> \n")
+print("There are 20 questions in each level \n")
+print(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> \n")
 
 def wholeApp():
     global total_score
@@ -95,8 +100,7 @@ def wholeApp():
                 print("Choose a option a, b or c")
                 continue
             break
-            # else:
-            #     print("Kindly enter a valid option (a, b, or c).")
+            
                 
         
           if user_answer==ans: 
@@ -108,12 +112,15 @@ def wholeApp():
        
 
     def easy():
+        random.shuffle(easy_questions)
         logic(easy_questions)
 
     def medium():
+        random.shuffle(medium_questions)
         logic(medium_questions)
 
     def difficult():
+        random.shuffle(difficult_questions)
         logic(difficult_questions)
 
         
@@ -123,7 +130,7 @@ def wholeApp():
         medium()
     elif user_choice=="difficult":
         difficult()
-        # final score
+       
     print("---------------------------")
     print("Your Final Result")
     print("---------------------------")
