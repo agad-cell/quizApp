@@ -134,7 +134,7 @@ def wholeApp():
     print("---------------------------")
     print("Your Final Result")
     print("---------------------------")
-    print("total question: 20")
+    print("Total question: 20")
     print("Total score:", total_score)
     print("Incorrect answers:", 20 - total_score)
     print("Your score:", total_score, "/ 20")
