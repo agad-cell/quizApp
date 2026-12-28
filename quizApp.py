@@ -8,6 +8,8 @@ print("Each correct answer earns you 1 point your score starts at 0")
 print("There are 20 questions in each level")
 
 def wholeApp():
+    global total_score
+    total_score=0
     user_choice = input("Which level would you like to play: Easy, Medium, or Difficult? ").lower()
     easy_questions = [
                 ("Who is the father of computer ",["Charles Babage","Allan Turing","Bill Gates" ], "a"),
@@ -79,10 +81,10 @@ def wholeApp():
             ("Which SQL command is used to retrieve data from a database?", ["SELECT", "DELETE", "UPDATE"], "a")
         ]
 
-
+    
     def logic(questions):
-     
-        total_score=0
+        global total_score
+        
         for question, options, ans in questions:
           while True:
             user_answer = input(f'''{question}
@@ -90,6 +92,7 @@ def wholeApp():
             b) {options[1]},
             c) {options[2]} ''').lower().strip()
             if user_answer not in ["a","b","c"]:
+                print("Choose a option a, b or c")
                 continue
             break
             # else:
@@ -102,7 +105,7 @@ def wholeApp():
           else:
                 print("Your answer is incorrect. The correct answer is:", ans)
 
-
+       
 
     def easy():
         logic(easy_questions)
@@ -124,9 +127,10 @@ def wholeApp():
     print("---------------------------")
     print("Your Final Result")
     print("---------------------------")
-    if user_choice=="easy":
-        total_questions=easy_questions
-        print("All questions 20",total_questions,"correct answer",ans)
+    print("total question: 20")
+    print("Total score:", total_score)
+    print("Incorrect answers:", 20 - total_score)
+    print("Your score:", total_score, "/ 20")
 
     
 
