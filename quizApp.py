@@ -1,7 +1,7 @@
 # add more 20 questions (done)
 # fix the wordings (done)
 # add topics and let the user choose a topic (functions) (done)
-# add final 
+# add final result
 
 print("Quiz app")
 print("Each correct answer earns you 1 point your score starts at 0")
@@ -115,12 +115,22 @@ def wholeApp():
 
         
     if user_choice=="easy":
-        
         easy()
     elif user_choice=="medium":
         medium()
     elif user_choice=="difficult":
         difficult()
+        # final score
+    print("---------------------------")
+    print("Your Final Result")
+    print("---------------------------")
+    if user_choice=="easy":
+        total_questions=easy_questions
+        print("All questions 20",total_questions,"correct answer",ans)
+
+    
+
+
 wholeApp()
 
 
